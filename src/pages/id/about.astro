@@ -16,22 +16,22 @@ const initialStats = await fetchBuildTimeStats(import.meta.env.GITHUB_TOKEN)
 const stack = ['TypeScript', 'Vue 3', 'React', 'NestJS', 'Node.js', 'PostgreSQL', 'Redis', 'Docker']
 
 const beyondCode = [
-  { label: 'Perjalanan solo', detail: 'Jalan-jalan pelan ke Sumatera & Jawa — 4 provinsi tahun 2025' },
+  { label: 'Perjalanan solo', detail: 'Jalan-jalan pelan ke Sumatera & Jawa, 4 provinsi tahun 2025' },
   { label: 'Open source', detail: 'Kontribusi ke tooling kecil Vue + Astro di akhir pekan' },
-  { label: 'Fotografi', detail: 'Pemakai lensa manual — Fujifilm X-T2 + 35mm prime' },
+  { label: 'Fotografi', detail: 'Pemakai lensa manual, Fujifilm X-T2 + 35mm prime' },
   { label: 'Membaca', detail: 'Sedang baca ulang Designing Data-Intensive Applications (pelan-pelan)' },
 ]
 ---
 
 <MainLayout
-  title="Tentang — Ricki Friadi"
-  description="Ricki Friadi — fullstack developer di Jakarta. Cerita, pekerjaan saat ini, dan pengalaman di balik sistem yang saya bangun."
+  title="Tentang · Ricki Friadi"
+  description="Ricki Friadi, fullstack developer di Jakarta. Cerita, pekerjaan saat ini, dan pengalaman di balik sistem yang saya bangun."
   lang="id"
   hreflangPairs={[
     { lang: 'en', href: 'https://rickyfrdy.my.id/about/' },
     { lang: 'id', href: 'https://rickyfrdy.my.id/id/about/' },
   ]}
-  schema={webPageSchema('Tentang — Ricki Friadi', 'Ricki Friadi — fullstack developer di Jakarta. Cerita, pekerjaan saat ini, dan pengalaman di balik sistem yang saya bangun.', 'https://rickyfrdy.my.id/id/about/')}
+  schema={webPageSchema('Tentang · Ricki Friadi', 'Ricki Friadi, fullstack developer di Jakarta. Cerita, pekerjaan saat ini, dan pengalaman di balik sistem yang saya bangun.', 'https://rickyfrdy.my.id/id/about/')}
 >
   <PageAnimations />
 
@@ -42,7 +42,7 @@ const beyondCode = [
     <div class="relative grid gap-10 md:grid-cols-[1.4fr_1fr] md:items-end md:gap-16">
       <!-- Title block -->
       <div>
-        <p class="eyebrow mb-4" data-hero-reveal>Tentang</p>
+        <p class="eyebrow mb-4" data-hero-reveal>Subjek</p>
         <h1
           class="title-display"
           style="font-size: clamp(2.4rem, 7vw, 5rem); line-height: 0.93"
@@ -54,7 +54,7 @@ const beyondCode = [
         </h1>
         <p class="text-muted mt-6 max-w-md text-sm leading-relaxed" data-hero-reveal>
           Fullstack developer berbasis di Jakarta. Saya membangun sistem di balik fintech
-          Indonesia — micro-frontends, microservices NestJS, dan arsitektur yang membuatnya
+          Indonesia, micro-frontends, microservices NestJS, dan arsitektur yang membuatnya
           tetap mudah dipelihara di skala besar.
         </p>
 
@@ -104,16 +104,16 @@ const beyondCode = [
           >
             <!-- Fallback pattern when no scene.jpg exists -->
             <div class="absolute inset-0 flex flex-col items-center justify-center gap-3" aria-hidden="true">
-              <div class="grid grid-cols-3 gap-1.5 opacity-30">
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
-                <div class="size-6 rounded-sm bg-accent/40" />
+              <div class="grid grid-cols-3 gap-2 opacity-60">
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
+                <div class="size-6 bg-border/50" />
               </div>
               <span class="font-mono text-muted text-[10px] uppercase tracking-[0.15em]">
                 Jakarta, ID
@@ -132,15 +132,15 @@ const beyondCode = [
     </div>
   </section>
 
-  <!-- ─── § 01 — Cerita ────────────────────────────────────────── -->
+  <!-- ─── CASE 01 · Cerita ────────────────────────────────────────── -->
   <section class="border-border border-b" data-stagger-group>
     <div class="chapter-heading px-4">
-      <span class="chapter-label">§ 01 — Cerita</span>
+      <span class="chapter-label">CASE 01 · Cerita</span>
     </div>
 
     <div class="max-w-2xl space-y-5 px-4 pb-12 text-sm leading-relaxed">
       <p data-stagger-item>
-        Saya mulai menulis kode tahun 2020 lewat proyek skripsi — chatbot Python yang menjawab
+        Saya mulai menulis kode tahun 2020 lewat proyek skripsi, chatbot Python yang menjawab
         pertanyaan mahasiswa Universitas Riau tentang program Kukerta. Akurasinya mencapai
         80% pada dataset 3.000 pasangan yang saya kurasi manual, dan dirilis ke kantor administrasi.
         Saya pikir saya sudah selesai.
@@ -148,29 +148,29 @@ const beyondCode = [
       <p data-stagger-item>
         Lalu di April 2021, magang pertama di PT. Sumatera Kalimantan Jaya memberi saya 14 hari
         untuk merilis website profil perusahaan. CodeIgniter, PHP, tekanan deadline. Kami rilis
-        tepat waktu. Kebiasaan itu —
-        <span class="text-foreground font-semibold">rilis cepat, iterasi dengan jujur</span> —
+        tepat waktu. Kebiasaan itu , 
+        <span class="text-foreground font-semibold">rilis cepat, iterasi dengan jujur</span> , 
         masih melekat sampai sekarang.
       </p>
       <p data-stagger-item>
         Dua tahun freelancing menyusul: React, Node.js, Express, integrasi MongoDB, MySQL, dan
         PostgreSQL untuk klien UKM di Pekanbaru. Kerjanya tidak glamor tapi memaksa saya jadi
-        generalis — sesuatu yang sulit didapat kalau cuma di satu stack di satu perusahaan.
+        generalis, sesuatu yang sulit didapat kalau cuma di satu stack di satu perusahaan.
       </p>
       <p data-stagger-item>
         Saya bergabung dengan <span class="text-foreground font-semibold">PT. Pegadaian</span>
         bulan Mei 2023 sebagai Software Engineer. Sejak 2024 saya fokus di micro-frontends dan
-        microservices — migrasi monolith CodeIgniter ke 9 microservices NestJS dengan Factory
+        microservices, migrasi monolith CodeIgniter ke 9 microservices NestJS dengan Factory
         pattern, ikut bangun platform Module Federation yang melayani 1,5 juta pengguna, dan
         menjaga coverage Vitest ≥80% di semua modul.
       </p>
     </div>
   </section>
 
-  <!-- ─── § 02 — Saat Ini ──────────────────────────────────────── -->
+  <!-- ─── CASE 02 · Saat Ini ──────────────────────────────────────── -->
   <section class="border-border border-b" data-stagger-group>
     <div class="chapter-heading px-4">
-      <span class="chapter-label">§ 02 — Saat ini</span>
+      <span class="chapter-label">CASE 02 · Saat ini</span>
     </div>
 
     <div class="grid gap-10 px-4 pb-12 md:grid-cols-2">
@@ -189,7 +189,7 @@ const beyondCode = [
           {stack.map((t) => {
             const url = getSkillIconUrl(t)
             return url ? (
-              <span class="inline-flex items-center gap-1.5 rounded-lg border border-border/40 bg-secondary/30 px-2.5 py-1 font-mono text-xs text-muted">
+              <span class="inline-flex items-center gap-2 rounded-lg border border-border/40 bg-secondary/30 px-3 py-1 font-mono text-xs text-muted">
                 <img src={url} alt={t} title={t} width="18" height="18" class="rounded-sm" loading="lazy" />
                 {t}
               </span>
@@ -202,10 +202,10 @@ const beyondCode = [
     </div>
   </section>
 
-  <!-- ─── § 03 — Di Luar Kode ──────────────────────────────────── -->
+  <!-- ─── CASE 03 · Di Luar Kode ──────────────────────────────────── -->
   <section class="border-border border-b" data-stagger-group>
     <div class="chapter-heading px-4">
-      <span class="chapter-label">§ 03 — Di luar kode</span>
+      <span class="chapter-label">CASE 03 · Di luar kode</span>
     </div>
 
     <div class="px-4 pb-12">
@@ -231,13 +231,13 @@ const beyondCode = [
     </div>
   </section>
 
-  <!-- ─── § 04 — Orang yang pernah bekerja dengan saya ─────────── -->
-  <CollaboratorsSection sectionLabel="§ 04 — Orang yang pernah bekerja dengan saya" />
+  <!-- ─── CASE 04 · Orang yang pernah bekerja dengan saya ─────────── -->
+  <CollaboratorsSection sectionLabel="CASE 04 · Orang yang pernah bekerja dengan saya" />
 
-  <!-- ─── § 05 — GitHub ────────────────────────────────────────── -->
+  <!-- ─── CASE 05 · GitHub ────────────────────────────────────────── -->
   <section class="border-border border-b">
     <div class="chapter-heading px-4">
-      <span class="chapter-label">§ 05 — GitHub</span>
+      <span class="chapter-label">CASE 05 · GitHub</span>
     </div>
 
     <div class="grid gap-6 px-4 pb-12">
@@ -269,14 +269,14 @@ const beyondCode = [
     <div class="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
       <a
         href="/id/contact"
-        class="bg-accent text-background hover:bg-accent-hover inline-flex h-11 items-center rounded-lg px-6 text-sm font-medium transition-colors"
+        class="bg-accent text-background hover:bg-accent-hover inline-flex min-h-11 py-2 items-center rounded-lg px-6 text-sm font-medium transition-colors"
         data-btn-hover
       >
         Hubungi saya
       </a>
       <a
         href="/id/projects"
-        class="border-border text-foreground hover:bg-secondary inline-flex h-11 items-center rounded-lg border px-6 text-sm font-medium transition-colors"
+        class="border-border text-foreground hover:bg-secondary inline-flex min-h-11 py-2 items-center rounded-lg border px-6 text-sm font-medium transition-colors"
         data-btn-hover
       >
         Lihat proyek
